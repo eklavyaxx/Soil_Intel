@@ -1,0 +1,4 @@
+shapefiles/**/*.shp filter=lfs diff=lfs merge=lfs -text
+shapefiles/**/*.dbf filter=lfs diff=lfs merge=lfs -text
+shapefiles/**/*.shx filter=lfs diff=lfs merge=lfs -text
+shapefiles/**/*.prj filter=lfs diff=lfs merge=lfs -text

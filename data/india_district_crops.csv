@@ -1,0 +1,541 @@
+State/UT,District,Crops
+Haryana,Ambala,"Wheat, Rice, Maize, Gram"
+Haryana,Faridabad,"Wheat, Bajra, Mustard"
+Haryana,Fatehabad,Citrus
+Haryana,Gurugram,"Amla, Jowar, Bajra, Wheat, Barley, Gram"
+Haryana,Hisar,"Wheat, Rice, Cotton, Gram, Oilseed, Pulses"
+Haryana,Jhajjar,"Wheat, Gram, Rice"
+Haryana,Kaithal,"Wheat, Rice"
+Haryana,Karnal,"Sunflower, Rice (Basmati), Sugarcane"
+Haryana,Kurukshetra,"Wheat, Rice, Rice (Basmati), Sugarcane"
+Haryana,Mahendragarh,"Spices, Wheat, Mustard, Gram, Bajra"
+Haryana,Nuh,Tomato
+Haryana,Palwal,"Wheat, Bajra, Mustard"
+Haryana,Panchkula,"Ginger, Rice, Wheat, Gram, Maize"
+Haryana,Panipat,Carrot
+Haryana,Rewari,"Mustard, Wheat, Rice, Gram"
+Haryana,Rohtak,"Jowar, Bajra, Wheat, Sugarcane, Cotton, Gram, Maize"
+Haryana,Sirsa,—
+Haryana,Sonipat,"Mushroom, Jowar, Bajra, Wheat, Rice, Sunflower, Sugarcane, Pulses"
+Haryana,Yamunanagar,"Wheat, Sugarcane, Maize, Gram, Sunflower"
+Haryana,Bhiwani,Citrus
+Haryana,Charki Dadri,—
+Himachal Pradesh,Bilaspur,Turmeric
+Himachal Pradesh,Chamba,Apple
+Himachal Pradesh,Hamirpur,—
+Himachal Pradesh,Kangra,Mango
+Himachal Pradesh,Kinnaur,Fruit Wine
+Himachal Pradesh,Kullu,Apple
+Himachal Pradesh,Lahul And Spiti,Sea Buckthorn
+Himachal Pradesh,Mandi,"Peas, Vegetables"
+Himachal Pradesh,Shimla,Apple
+Himachal Pradesh,Sirmaur,"Ginger, Garlic"
+Himachal Pradesh,Solan,Mushroom
+Himachal Pradesh,Una,Potato
+Jharkhand,Bokaro,Jackfruit
+Jharkhand,Chatra,Tomato
+Jharkhand,Deoghar,Mango
+Jharkhand,Dhanbad,Jackfruit
+Jharkhand,Dumka,Mango
+Jharkhand,East Singhbum,Turmeric
+Jharkhand,Garhwa,Custard Apple
+Jharkhand,Giridih,Groundnut
+Jharkhand,Godda,Mango
+Jharkhand,Gumla,Tamarind
+Jharkhand,Hazaribagh,Tomato
+Jharkhand,Jamtara,Jackfruit
+Jharkhand,Khunti,Tamarind
+Jharkhand,Koderma,Tomato
+Jharkhand,Latehar,Tamarind
+Jharkhand,Lohardaga,Ginger
+Jharkhand,Pakur,Litchi
+Jharkhand,Palamu,Tomato
+Jharkhand,Ramgarh,Potato
+Jharkhand,Ranchi,Mushroom
+Jharkhand,Sahebganj,Mango
+Jharkhand,Saraikela Kharsawan,Pineapple
+Jharkhand,Simdega,Turmeric
+Jharkhand,West Singhbhum,Tamarind
+Karnataka,Bagalkote,Sugarcane
+Karnataka,Belagavi,Sugarcane
+Karnataka,Mandya,Sugarcane
+Karnataka,Bidar,Ginger
+Karnataka,Chamarajanagara,Turmeric
+Karnataka,Chikkaballapura,Tomato
+Karnataka,Kolar,Tomato
+Karnataka,Chitradurga,Groundnut
+Karnataka,Yadgir,Groundnut
+Karnataka,Davangere,Millets
+Karnataka,Dharwad,Mango
+Karnataka,Haveri,Mango
+Karnataka,Gadag,Byadagi Chilli
+Karnataka,Kalaburagi,Red Gram
+Karnataka,Kodagu,Coffee
+Karnataka,Mysuru,Banana
+Karnataka,Raichur,Chilli
+Karnataka,Ramanagara,Coconut
+Karnataka,Tumakuru,Coconut
+Karnataka,Hassan,Coconut
+Karnataka,Shivamogga,Pineapple
+Karnataka,Vijayapura,Lemon
+Karnataka,Chikkamagaluru,Spices
+Karnataka,Uttara Kannada,Spices
+Karnataka,Koppal,Guava
+Kerala,Alappuzha,Rice
+Kerala,Ernakulam,Pineapple
+Kerala,Idukki,Cardamom
+Kerala,Kannur,Banana
+Kerala,Kasaragod,Coconut
+Kerala,Kollam,Cashew
+Kerala,Kottayam,Tapioca
+Kerala,Kozhikode,Coconut
+Kerala,Malappuram,Coconut
+Kerala,Palakkad,Mango
+Kerala,Pathanamthitta,Jackfruit
+Kerala,Thiruvananthapuram,Banana
+Kerala,Thrissur,Nutmeg
+Kerala,Wayanad,Coffee
+Madhya Pradesh,Agar Malwa,Coriander
+Madhya Pradesh,Alirajpur,Custard Apple
+Madhya Pradesh,Anuppur,Jackfruit
+Madhya Pradesh,Ashoknagar,Sharbati Wheat
+Madhya Pradesh,Balaghat,Chilli
+Madhya Pradesh,Barwani,Banana
+Madhya Pradesh,Betul,Orange
+Madhya Pradesh,Bhind,Mustard
+Madhya Pradesh,Bhopal,Mushroom
+Madhya Pradesh,Burhanpur,Banana
+Madhya Pradesh,Chhatarpur,Sesame
+Madhya Pradesh,Chhindwara,Orange
+Madhya Pradesh,Damoh,Guava
+Madhya Pradesh,Datia,Lemon
+Madhya Pradesh,Dewas,Potato
+Madhya Pradesh,Dhar,Chilli
+Madhya Pradesh,Dindori,Millets
+Madhya Pradesh,Guna,Coriander
+Madhya Pradesh,Gwalior,Guava
+Madhya Pradesh,Harda,Chickpea
+Madhya Pradesh,Indore,Potato
+Madhya Pradesh,Jabalpur,Custard Apple
+Madhya Pradesh,Jhabua,Mango
+Madhya Pradesh,Katni,Custard Apple
+Madhya Pradesh,Khandwa,Banana
+Madhya Pradesh,Khargone,Chilli
+Madhya Pradesh,Mandla,Millets
+Madhya Pradesh,Mandsaur,Garlic
+Madhya Pradesh,Morena,Mustard
+Madhya Pradesh,Narsinghpur,Turmeric
+Madhya Pradesh,Neemuch,Garlic
+Madhya Pradesh,Panna,Amla
+Madhya Pradesh,Raisen,Chickpea
+Madhya Pradesh,Rajgarh,Coriander
+Madhya Pradesh,Ratlam,Garlic
+Madhya Pradesh,Rewa,Guava
+Madhya Pradesh,Sagar,Amla
+Madhya Pradesh,Satna,Guava
+Madhya Pradesh,Sehore,Sharbati Wheat
+Madhya Pradesh,Seoni,Custard Apple
+Madhya Pradesh,Shahdol,Jackfruit
+Madhya Pradesh,Shajapur,Coriander
+Madhya Pradesh,Sheopur,Guava
+Madhya Pradesh,Shivpuri,Amla
+Madhya Pradesh,Sidhi,Jackfruit
+Madhya Pradesh,Tikamgarh,Sesame
+Madhya Pradesh,Ujjain,Potato
+Madhya Pradesh,Umaria,Jackfruit
+Madhya Pradesh,Vidisha,Sharbati Wheat
+Maharashtra,Ahilyanagar,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Akola,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Sorghum"
+Maharashtra,Amravati,"Pigeon Pea, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Beed,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Sorghum, Maize"
+Maharashtra,Bhandara,"Pigeon Pea, Cotton, Chickpea, Groundnut, Rice"
+Maharashtra,Buldhana,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Sorghum, Maize"
+Maharashtra,Chandrapur,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum"
+Maharashtra,Chhatrapati Sambhajinagar,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Maize"
+Maharashtra,Dharashiv,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Dhule,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Gadchiroli,"Pigeon Pea, Cotton, Chickpea, Groundnut, Rice"
+Maharashtra,Gondia,"Pigeon Pea, Chickpea, Rice"
+Maharashtra,Hingoli,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Jalgaon,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Jalna,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Kolhapur,"Pigeon Pea, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Latur,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Groundnut, Rice, Sorghum, Maize"
+Maharashtra,Nagpur,"Pigeon Pea, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Nanded,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Nandurbar,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Nashik,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Palghar,"Pigeon Pea, Chickpea, Rice, Ragi"
+Maharashtra,Parbhani,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Pune,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Raigad,"Pigeon Pea, Chickpea, Rice, Ragi"
+Maharashtra,Ratnagiri,"Pigeon Pea, Rice, Ragi"
+Maharashtra,Sangli,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Satara,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Solapur,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Thane,"Pigeon Pea, Chickpea, Rice, Ragi"
+Maharashtra,Wardha,"Cotton, Chickpea, Rice, Sorghum, Maize"
+Maharashtra,Washim,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Sorghum"
+Maharashtra,Yavatmal,"Pigeon Pea, Pearl Millet, Cotton, Chickpea, Rice, Sorghum, Maize"
+Manipur,Bishnupur,Lotus Stem
+Manipur,Chandel,Ginger
+Manipur,Churachandpur,Passion Fruit
+Manipur,Imphal East,Rice (Black/Chakhao)
+Manipur,Imphal West,Pineapple
+Manipur,Jiribam,Lemon
+Manipur,Kakching,Rice (Black/Chakhao)
+Manipur,Kamjong,Chilli (Naga King)
+Manipur,Kangpokpi,Ginger
+Manipur,Noney,Orange
+Manipur,Pherzawl,Turmeric
+Manipur,Senapati,Kiwi
+Manipur,Tamenglong,Orange
+Manipur,Tengnoupal,Passion Fruit
+Manipur,Thoubal,Rice (Black/Chakhao)
+Manipur,Ukhrul,Large Cardamom
+Meghalaya,East Garo Hills,Banana
+Meghalaya,East Jaintia Hills,Turmeric
+Meghalaya,East Khasi Hills,Khasi Mandarin
+Meghalaya,North Garo Hills,Cashew Nut
+Meghalaya,Ri Bhoi,Pineapple
+Meghalaya,South Garo Hills,Ginger
+Meghalaya,South West Garo Hills,Jackfruit
+Meghalaya,South West Khasi Hills,Arecanut
+Meghalaya,West Garo Hills,Millets
+Meghalaya,West Jaintia Hills,Lakadong Turmeric
+Meghalaya,West Khasi Hills,Black Pepper
+Mizoram,Aizawl,Anthurium
+Mizoram,Champhai,Grape
+Mizoram,Hnahthial,Pineapple
+Mizoram,Khawzawl,Passion Fruit
+Mizoram,Kolasib,Arecanut
+Mizoram,Lawngtlai,Cashew Nut
+Mizoram,Lunglei,Orange
+Mizoram,Mamit,Banana
+Mizoram,Saiha (Siaha),Turmeric
+Mizoram,Saitual,Ginger
+Mizoram,Serchhip,Bird's Eye Chilli
+Nagaland,Chumoukedima,Pineapple
+Nagaland,Dimapur,Banana
+Nagaland,Kiphire,Large Cardamom
+Nagaland,Kohima,Naga Tree Tomato
+Nagaland,Longleng,Ginger
+Nagaland,Mokokchung,Kiwi
+Nagaland,Mon,Naga King Chilli
+Nagaland,Niuland,Passion Fruit
+Nagaland,Noklak,Millets
+Nagaland,Peren,Pineapple
+Nagaland,Phek,Potato
+Nagaland,Shamator,Turmeric
+Nagaland,Tseminyu,Orange
+Nagaland,Tuensang,Soybean
+Nagaland,Wokha,Banana
+Nagaland,Zunheboto,Axone (Soybean)
+Odisha,Anugul,Ginger
+Odisha,Balangir,Brinjal
+Odisha,Balasore,Banana
+Odisha,Bargarh,Rice
+Odisha,Bhadrak,Guava
+Odisha,Boudh,Jackfruit
+Odisha,Cuttack,Mango
+Odisha,Deogarh,Custard Apple
+Odisha,Dhenkanal,Turmeric
+Odisha,Gajapati,Cashew Nut
+Odisha,Ganjam,Cashew Nut
+Odisha,Jagatsinghapur,Rice
+Odisha,Jajapur,Banana
+Odisha,Jharsuguda,Mango
+Odisha,Kalahandi,Turmeric
+Odisha,Kandhamal,Turmeric
+Odisha,Kendrapara,Rice
+Odisha,Kendujhar (Keonjhar),Jackfruit
+Odisha,Khordha,Mango
+Odisha,Koraput,Coffee
+Odisha,Malkangiri,Millets
+Odisha,Mayurbhanj,Rice
+Odisha,Nabarangpur,Maize
+Odisha,Nayagarh,Jackfruit
+Odisha,Nuapada,Groundnut
+Odisha,Puri,Coconut
+Odisha,Rayagada,Turmeric
+Odisha,Sambalpur,Banana
+Odisha,Subarnapur (Sonepur),Rice
+Odisha,Sundargarh,Ginger
+Punjab,Amritsar,Basmati Rice
+Punjab,Barnala,Guava
+Punjab,Bathinda,Cotton
+Punjab,Faridkot,Kinnow
+Punjab,Fatehgarh Sahib,Turmeric
+Punjab,Fazilka,Kinnow
+Punjab,Ferozepur,Cotton
+Punjab,Gurdaspur,Maize
+Punjab,Hoshiarpur,Litchi
+Punjab,Jalandhar,Potato
+Punjab,Kapurthala,Basmati Rice
+Punjab,Ludhiana,Carrot
+Punjab,Malerkotla,Ginger
+Punjab,Mansa,Cotton
+Punjab,Moga,Basmati Rice
+Punjab,Pathankot,Mango
+Punjab,Patiala,Peas
+Punjab,Rupnagar (Ropar),Mushroom
+Punjab,Sahibzada Ajit Singh Nagar (Mohali),Tomato
+Punjab,Sangrur,Guava
+Punjab,Shaheed Bhagat Singh Nagar (Nawanshahr),Pear
+Punjab,Sri Muktsar Sahib,Cotton
+Punjab,Tarn Taran,Basmati Rice
+Rajasthan,Ajmer,Rose
+Rajasthan,Alwar,Onion
+Rajasthan,Banswara,Custard Apple
+Rajasthan,Baran,Coriander
+Rajasthan,Barmer,Cumin
+Rajasthan,Bharatpur,Mustard
+Rajasthan,Bhilwara,Maize
+Rajasthan,Bikaner,Isabgol
+Rajasthan,Bundi,Rice
+Rajasthan,Chittorgarh,Garlic
+Rajasthan,Churu,Bajra
+Rajasthan,Dausa,Guava
+Rajasthan,Dholpur,Lemon
+Rajasthan,Dungarpur,Turmeric
+Rajasthan,Hanumangarh,Kinnow
+Rajasthan,Jaipur,Tomato
+Rajasthan,Jaisalmer,Cumin
+Rajasthan,Jalore,Pomegranate
+Rajasthan,Jhalawar,Orange
+Rajasthan,Jhunjhunu,Mustard
+Rajasthan,Jodhpur,Cumin
+Rajasthan,Karauli,Guava
+Rajasthan,Kota,Coriander
+Rajasthan,Nagaur,Fenugreek
+Rajasthan,Pali,Pomegranate
+Rajasthan,Pratapgarh,Garlic
+Rajasthan,Rajsamand,Custard Apple
+Rajasthan,Sawai Madhopur,Guava
+Rajasthan,Sikar,Mustard
+Rajasthan,Sirohi,Amla
+Rajasthan,Ganganagar,Kinnow
+Rajasthan,Tonk,Coriander
+Rajasthan,Udaipur,Custard Apple
+Sikkim,Gangtok,Large Cardamom
+Sikkim,Gyalshing,Ginger
+Sikkim,Mangan,Buckwheat
+Sikkim,Namchi,Turmeric
+Sikkim,Pakyong,Dalle Khursani
+Sikkim,Soreng,Orange
+Tamil Nadu,Ariyalur,Cashew Nut
+Tamil Nadu,Chengalpattu,Groundnut
+Tamil Nadu,Chennai,—
+Tamil Nadu,Coimbatore,Coconut
+Tamil Nadu,Cuddalore,Jackfruit
+Tamil Nadu,Dharmapuri,Mango
+Tamil Nadu,Dindigul,Tomato
+Tamil Nadu,Erode,Turmeric
+Tamil Nadu,Kallakurichi,Groundnut
+Tamil Nadu,Kanchipuram,Paddy
+Tamil Nadu,Kanniyakumari,Banana
+Tamil Nadu,Karur,Drumstick
+Tamil Nadu,Krishnagiri,Mango
+Tamil Nadu,Madurai,Jasmine
+Tamil Nadu,Mayiladuthurai,Paddy
+Tamil Nadu,Nagapattinam,Paddy
+Tamil Nadu,Namakkal,Tapioca
+Tamil Nadu,The Nilgiris,Carrot
+Tamil Nadu,Perambalur,Maize
+Tamil Nadu,Pudukkottai,Groundnut
+Tamil Nadu,Ramanathapuram,Chilli
+Tamil Nadu,Ranipet,Paddy
+Tamil Nadu,Salem,Tapioca
+Tamil Nadu,Sivaganga,Millets
+Tamil Nadu,Tenkasi,Lemon
+Tamil Nadu,Thanjavur,Paddy
+Tamil Nadu,Theni,Grapes
+Tamil Nadu,Thoothukudi,Coriander
+Tamil Nadu,Tiruchirappalli,Banana
+Tamil Nadu,Tirunelveli,Banana
+Tamil Nadu,Tirupathur,Jackfruit
+Tamil Nadu,Tiruppur,Coconut
+Tamil Nadu,Thiruvallur,Paddy
+Tamil Nadu,Tiruvannamalai,Groundnut
+Tamil Nadu,Thiruvarur,Paddy
+Tamil Nadu,Vellore,Paddy
+Tamil Nadu,Villupuram,Groundnut
+Tamil Nadu,Virudhunagar,Sesame
+Telangana,Adilabad,Cotton
+Telangana,Bhadradri Kothagudem,Chilli
+Telangana,Hanumakonda,Mango
+Telangana,Hyderabad,Bakery Products
+Telangana,Jagitial,Mango
+Telangana,Jangoan,Turmeric
+Telangana,Jayashankar Bhupalapally,Millets
+Telangana,Jogulamba Gadwal,Groundnut
+Telangana,Kamareddy,Maize
+Telangana,Karimnagar,Mango
+Telangana,Khammam,Mango
+Telangana,Kumuram Bheem Asifabad,Soybean
+Telangana,Mahabubabad,Chilli
+Telangana,Mahabubnagar,Groundnut
+Telangana,Mancherial,Cotton
+Telangana,Medak,Maize
+Telangana,Medchal Malkajgiri,Bakery Products
+Telangana,Mulugu,Millets
+Telangana,Nagarkurnool,Groundnut
+Telangana,Nalgonda,Lemon
+Telangana,Narayanpet,Groundnut
+Telangana,Nirmal,Turmeric
+Telangana,Nizamabad,Turmeric
+Telangana,Peddapalli,Mango
+Telangana,Rajanna Sircilla,Mango
+Telangana,Ranga Reddy,Bakery Products
+Telangana,Sangareddy,Maize
+Telangana,Siddipet,Maize
+Telangana,Suryapet,Chilli
+Telangana,Vikarabad,Millets
+Telangana,Wanaparthy,Groundnut
+Telangana,Warangal,Mango
+Telangana,Yadadri Bhuvanagiri,Lemon
+Tripura,Dhalai,Turmeric
+Tripura,Gomati,Jackfruit
+Tripura,Khowai,Pineapple
+Tripura,North Tripura,Orange
+Tripura,Sepahijala,Cashew Nut
+Tripura,South Tripura,Arecanut
+Tripura,Unakoti,Ginger
+Tripura,West Tripura,Queen Pineapple
+Uttar Pradesh,Aligarh,Mango
+Uttar Pradesh,Ambedkar Nagar,Rice
+Uttar Pradesh,Amethi,Guava
+Uttar Pradesh,Amroha,Mango
+Uttar Pradesh,Ayodhya,Sugarcane
+Uttar Pradesh,Baghpat,Tomato
+Uttar Pradesh,Bahraich,Rice
+Uttar Pradesh,Ballia,Lentil
+Uttar Pradesh,Balrampur,Pulses
+Uttar Pradesh,Banda,Sesame
+Uttar Pradesh,Barabanki,Turmeric
+Uttar Pradesh,Bareilly,Mentha
+Uttar Pradesh,Basti,Banana
+Uttar Pradesh,Bijnor,Sugarcane
+Uttar Pradesh,Budaun,Pulses
+Uttar Pradesh,Bulandshahr,Mango
+Uttar Pradesh,Chandauli,Rice
+Uttar Pradesh,Chitrakoot,Amla
+Uttar Pradesh,Deoria,Rice
+Uttar Pradesh,Etah,Sesame
+Uttar Pradesh,Etawah,Guava
+Uttar Pradesh,Farrukhabad,Potato
+Uttar Pradesh,Fatehpur,Amla
+Uttar Pradesh,Firozabad,Rice
+Uttar Pradesh,Gautam Buddha Nagar,Mushroom
+Uttar Pradesh,Ghaziabad,Carrot
+Uttar Pradesh,Ghazipur,Sugarcane
+Uttar Pradesh,Gonda,Rice
+Uttar Pradesh,Gorakhpur,Chilli
+Uttar Pradesh,Hamirpur,Sesame
+Uttar Pradesh,Hapur,Papaya
+Uttar Pradesh,Hardoi,Rice
+Uttar Pradesh,Hathras,Asafoetida
+Uttar Pradesh,Jalaun,Pulses
+Uttar Pradesh,Jaunpur,Guava
+Uttar Pradesh,Jhansi,Lemon
+Uttar Pradesh,Kannauj,Mentha
+Uttar Pradesh,Kanpur Dehat,Potato
+Uttar Pradesh,Kanpur Nagar,Guava
+Uttar Pradesh,Kasganj,Sesame
+Uttar Pradesh,Kaushambi,Banana
+Uttar Pradesh,Kushi Nagar,Banana
+Uttar Pradesh,Lakhimpur Kheri,Sugarcane
+Uttar Pradesh,Lalitpur,Pulses
+Uttar Pradesh,Lucknow,Mango
+Uttar Pradesh,Maharajganj,Rice
+Uttar Pradesh,Mahoba,Sesame
+Uttar Pradesh,Mainpuri,Potato
+Uttar Pradesh,Mathura,Mushroom
+Uttar Pradesh,Mau,Rice
+Uttar Pradesh,Meerut,Guava
+Uttar Pradesh,Mirzapur,Mango
+Uttar Pradesh,Moradabad,Mentha
+Uttar Pradesh,Muzaffarnagar,Sugarcane
+Uttar Pradesh,Pilibhit,Rice
+Uttar Pradesh,Pratapgarh,Amla
+Uttar Pradesh,Prayagraj,Guava
+Uttar Pradesh,Rae Bareli,Rice
+Uttar Pradesh,Rampur,Mentha
+Uttar Pradesh,Saharanpur,Mango
+Uttar Pradesh,Sambhal,Mentha
+Uttar Pradesh,Sant Kabeer Nagar,Rice
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),Rice
+Uttar Pradesh,Shahjahanpur,Rice
+Uttar Pradesh,,Sugarcane
+Uttar Pradesh,Shravasti,Rice
+Uttar Pradesh,Siddharth Nagar,Rice
+Uttar Pradesh,Sitapur,Rice
+Uttar Pradesh,Sonbhadra,Millets
+Uttar Pradesh,Sultanpur,Rice
+Uttar Pradesh,Unnao,Potato
+Uttar Pradesh,Varanasi,Banana
+Uttarakhand,Almora,Orange (Malta)
+Uttarakhand,Bageshwar,Kidney Bean (Rajma)
+Uttarakhand,Chamoli,Amaranth
+Uttarakhand,Champawat,Turmeric
+Uttarakhand,Dehradun,Rice (Basmati)
+Uttarakhand,Haridwar,Sugarcane
+Uttarakhand,Nainital,Peach
+Uttarakhand,Pauri Garhwal,Lemon
+Uttarakhand,Pithoragarh,Large Cardamom
+Uttarakhand,Rudra Prayag,Rice (Red)
+Uttarakhand,Tehri Garhwal,Ginger
+Uttarakhand,Udam Singh Nagar,Mango
+Uttarakhand,Uttar Kashi,Apple
+West Bengal,Alipurduar,Ginger
+West Bengal,Bankura,Tomato
+West Bengal,Birbhum,Mango
+West Bengal,Coochbehar,Black Rice
+West Bengal,Dakshin Dinajpur,Brinjal
+West Bengal,Darjeeling,Large Cardamom
+West Bengal,Hooghly,Potato
+West Bengal,Howrah,Guava
+West Bengal,Jalpaiguri,Pineapple
+West Bengal,Jhargram,Cashew Nut
+West Bengal,Kalimpong,Ginger
+West Bengal,Kolkata,Bakery Products
+West Bengal,Maldah,Mango
+West Bengal,Murshidabad,Mango
+West Bengal,Nadia,Litchi
+West Bengal,North 24 Parganas,Guava
+West Bengal,Paschim Bardhaman,Mushroom
+West Bengal,Paschim Medinipur,Cashew Nut
+West Bengal,Purba Bardhaman,Rice
+West Bengal,Purba Medinipur,Betel Vine
+West Bengal,Purulia,Millet
+West Bengal,South 24 Parganas,Coconut
+West Bengal,Uttar Dinajpur,Maize
+Andaman & Nicobar Islands,Nicobars,Coconut
+Andaman & Nicobar Islands,North And Middle Andaman,Arecanut
+Andaman & Nicobar Islands,South Andamans,Banana
+Dadra & Nagar Haveli and Daman & Diu,Dadra & Nagar Haveli,Chikoo (Sapota)
+Dadra & Nagar Haveli and Daman & Diu,Daman,Banana
+Dadra & Nagar Haveli and Daman & Diu,Diu,Coconut
+Jammu & Kashmir,Anantnag,Apple
+Jammu & Kashmir,Bandipora,Rajma
+Jammu & Kashmir,Baramulla,Apple
+Jammu & Kashmir,Budgam,Saffron
+Jammu & Kashmir,Doda,Rajma
+Jammu & Kashmir,Ganderbal,Cherry
+Jammu & Kashmir,Jammu,Basmati Rice
+Jammu & Kashmir,Kathua,Mango
+Jammu & Kashmir,Kishtwar,Walnut
+Jammu & Kashmir,Kulgam,Apple
+Jammu & Kashmir,Kupwara,Rajma
+Jammu & Kashmir,Poonch,Honey
+Jammu & Kashmir,Pulwama,Saffron
+Jammu & Kashmir,Rajouri,Ginger
+Jammu & Kashmir,Ramban,Red Rice
+Jammu & Kashmir,Reasi,Turmeric
+Jammu & Kashmir,Samba,Basmati Rice
+Jammu & Kashmir,Shopian,Apple
+Jammu & Kashmir,Srinagar,Cherry
+Jammu & Kashmir,Udhampur,Amla
+Ladakh,Kargil,Apricot
+Ladakh,Leh,Sea Buckthorn
+Lakshadweep,Lakshadweep,Coconut
